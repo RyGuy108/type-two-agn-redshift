@@ -1,0 +1,25 @@
+{
+  "paper_reconstruction": {
+    "random_state": 42,
+    "n_rows": 255,
+    "n_train": 204,
+    "n_test": 51,
+    "gpr_mse": 0.05931892906686338,
+    "gpr_rmse": 0.24355477631708106,
+    "gpr_r2": 0.5665450288816196,
+    "linear_mse": 0.05759730138622589,
+    "linear_rmse": 0.23999437782211877,
+    "linear_r2": 0.5791252977490189,
+    "optimized_kernel": "DotProduct(sigma_0=1.58) + WhiteKernel(noise_level=0.0759)",
+    "missing_before_imputation": {
+      "log_lx": 0,
+      "log_l_bol": 15,
+      "hardxray_bc": 15,
+      "log_stellar_mass": 0,
+      "abs_umag": 0,
+      "abs_vmag": 0,
+      "abs_jmag": 0,
+      "u_minus_v": 0
+    }
+  }
+}
